@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "solocloud.host",
-    "port": 25565,
+    "ip": "ajaominecraftkhele.aternos.me",
+    "port": 22050,
     "version": "26.1.2",
     "try-creative": false
   },
